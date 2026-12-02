@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Assignnment 2</h1>
+    <p>Manage your store database</p>
+</header>
+
+<main>
+
+    <!-- Customers -->
+    <section>
+        <h2>1. Customers</h2>
+        <button onclick="loadCustomers()">Refresh</button>
+        <button onclick="addCustomer()">Add Customer</button>
+        <table>
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Actions</th>
+            </tr>
+            </thead>
+            <tbody id="customersTable"></tbody>
+        </table>
+    </section>
+
+    <!-- Employees -->
+    <section>
+        <h2>2. Employees</h2>
+        <button onclick="loadEmployees()">Refresh</button>
+        <button onclick="addEmployee()">Add Employee</button>
+        <table>
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Position</th>
+                <th>Salary</th>
+                <th>Actions</th>
+            </tr>
+            </thead>
+            <tbody id="employeesTable"></tbody>
+        </table>
+    </section>
+
+    <!-- Products -->
+    <section>
+        <h2>3. Products</h2>
+        <button onclick="loadProducts()">Refresh</button>
+        <button onclick="addProduct()">Add Product</button>
+        <table>
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Actions</th>
+            </tr>
+            </thead>
+            <tbody id="productsTable"></tbody>
+        </table>
+    </section>
+
+    <!-- Orders -->
+    <section>
+        <h2>4. Orders</h2>
+        <button onclick="loadOrders()">Refresh</button>
+        <button onclick="addOrder()">Add Order</button>
+        <table>
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Customer ID</th>
+                <th>Total Price</th>
+                <th>Order Date</th>
+                <th>Actions</th>
+            </tr>
+            </thead>
+            <tbody id="ordersTable"></tbody>
+        </table>
+    </section>
+
+    <!-- Order Details -->
+    <section>
+        <h2>5. Order Details</h2>
+        <button onclick="loadOrderDetails()">Refresh</button>
+        <button onclick="addOrderDetail()">Add Order Detail</button>
+        <table>
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Order ID</th>
+                <th>Product ID</th>
+                <th>Quantity</th>
+                <th>Actions</th>
+            </tr>
+            </thead>
+            <tbody id="orderDetailsTable"></tbody>
+        </table>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
